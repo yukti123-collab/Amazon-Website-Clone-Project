@@ -41,6 +41,7 @@ Amazon-Website-Clone-Project/
 - CSS Grid
 - Responsive Web Design
 - Navigation Bar Design
+----
 ##👨‍💻 Author-
 **Yukti Garg**
 🎓 B.Tech CSE Student
